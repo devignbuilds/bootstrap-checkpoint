@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>La Tavola - Restaurant Menu</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#">La Tavola</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navMenu"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About Us</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div
+      class="bg-dark text-white text-center py-5 mb-5"
+      style="
+        background-image: url('https://images.unsplash.com/photo-1600891963939-a7c2f3f1f6be?auto=format&fit=crop&w=1400&q=80');
+        background-size: cover;
+        background-position: center;
+      "
+    >
+      <h1 class="display-4 fw-bold">Fresh. Authentic. Delicious.</h1>
+      <a href="#menu" class="btn btn-primary btn-lg mt-3">Explore Menu</a>
+    </div>
+
+    <!-- Menu Section -->
+    <section id="menu" class="container py-5">
+      <h2 class="text-center mb-4">Our Menu</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <!-- Margherita Pizza -->
+        <div class="col">
+          <div class="card h-100">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1679924471066-dd984e92f395?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="card-img-top"
+              alt="Margherita Pizza"
+              style="height: 250px; object-fit: cover"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Margherita Pizza</h5>
+              <p class="card-text">
+                Classic pizza topped with fresh basil and mozzarella.
+              </p>
+              <p class="fw-bold">$11.50</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Creamy Alfredo Pasta -->
+        <div class="col">
+          <div class="card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1600891964599-f61ba0e24092?auto=format&fit=crop&w=800&q=80"
+              class="card-img-top"
+              alt="Creamy Alfredo Pasta"
+              style="height: 250px; object-fit: cover"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Creamy Alfredo Pasta</h5>
+              <p class="card-text">
+                Rich homemade Alfredo sauce over tender fettuccine.
+              </p>
+              <p class="fw-bold">$14.99</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mediterranean Salad -->
+        <div class="col">
+          <div class="card h-100">
+            <img
+              src="https://images.unsplash.com/photo-1722032617357-7b09276b1a8d?q=80&w=1173&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="card-img-top"
+              alt="Mediterranean Salad"
+              style="height: 250px; object-fit: cover"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Mediterranean Salad</h5>
+              <p class="card-text">
+                A refreshing mix of greens, olives, feta, and vinaigrette.
+              </p>
+              <p class="fw-bold">$9.99</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grilled Ribeye Steak -->
+        <div class="col">
+          <div class="card h-100">
+            <img
+              src="https://plus.unsplash.com/premium_photo-1726826532692-120208647946?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              class="card-img-top"
+              alt="Grilled Ribeye Steak"
+              style="height: 250px; object-fit: cover"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Grilled Ribeye Steak</h5>
+              <p class="card-text">
+                Juicy ribeye steak grilled to perfection, served with herbs.
+              </p>
+              <p class="fw-bold">$24.99</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Seafood Linguine -->
+        <div class="col">
+          <div class="card h-100">
+            <img
+              src="https://www.marthastewart.com/thmb/t0tRefl7I0G6eVfIf9LPttcSX8w=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/frutti-di-mare-linguine-103104126_vert-05b9d127416c4d04bf915df9650989bc.jpg"
+              class="card-img-top"
+              alt="Seafood Linguine"
+              style="height: 250px; object-fit: cover"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Seafood Linguine</h5>
+              <p class="card-text">
+                Linguine tossed with shrimp, mussels, and a light garlic sauce.
+              </p>
+              <p class="fw-bold">$18.50</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Classic Tiramisu -->
+        <div class="col">
+          <div class="card h-100">
+            <img
+              src="https://staticcookist.akamaized.net/wp-content/uploads/sites/22/2024/09/THUMB-VIDEO-2_rev1-56.jpeg"
+              class="card-img-top"
+              alt="Classic Tiramisu"
+              style="height: 250px; object-fit: cover"
+            />
+            <div class="card-body">
+              <h5 class="card-title">Classic Tiramisu</h5>
+              <p class="card-text">
+                Traditional Italian dessert layered with mascarpone and coffee.
+              </p>
+              <p class="fw-bold">$7.50</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
